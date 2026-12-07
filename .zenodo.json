@@ -1,0 +1,14 @@
+{
+  "upload_type": "software",
+  "title": "ELIPAR Protection Monitoring Dashboard, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda"
+    }
+  ],
+  "description": "Standalone portfolio demonstration of a weekly protection programme monitoring dashboard. It presents synthetic aggregate reporting, fictional site and service-area filters, target progress, and example data-quality checks. It has no connection to CommCare, DHIS2, IRC systems, a database, or a live server. All labels and values are fictional. It is not for operational use.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["protection monitoring", "humanitarian data", "dashboard", "data quality", "synthetic data"]
+}

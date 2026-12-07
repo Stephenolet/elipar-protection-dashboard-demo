@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Synthetic demonstration of a protection programme monitoring dashboard.">
+  <title>ELIPAR Protection Monitoring Dashboard | Synthetic Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">PM</div>
+    <div class="brand-copy">
+      <p class="eyebrow">Portfolio demonstration</p>
+      <h1>Protection Monitoring Dashboard</h1>
+    </div>
+    <span class="demo-badge">Synthetic data</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro-row" aria-label="Dashboard summary">
+      <div>
+        <h2>Weekly programme overview</h2>
+        <p>Explore aggregated reporting across four fictional sites and four service areas.</p>
+      </div>
+      <p class="data-note"><span aria-hidden="true">●</span> No live system connection</p>
+    </section>
+
+    <section class="filters panel" aria-label="Dashboard filters">
+      <label>Site
+        <select id="siteFilter" aria-label="Filter by site">
+          <option value="all">All sites</option>
+          <option value="Site A">Site A</option>
+          <option value="Site B">Site B</option>
+          <option value="Site C">Site C</option>
+          <option value="Site D">Site D</option>
+        </select>
+      </label>
+      <label>Service area
+        <select id="sectorFilter" aria-label="Filter by service area">
+          <option value="all">All service areas</option>
+          <option value="Community support">Community support</option>
+          <option value="Child protection">Child protection</option>
+          <option value="GBV services">GBV services</option>
+          <option value="Shelter and NFI">Shelter and NFI</option>
+        </select>
+      </label>
+      <span class="filter-hint">Filters update the summary and table.</span>
+    </section>
+
+    <section class="metric-grid" id="metrics" aria-label="Summary indicators" aria-live="polite"></section>
+
+    <section class="content-grid">
+      <article class="panel trend-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Reporting pattern</p>
+            <h2>Submissions by week</h2>
+          </div>
+          <span class="small-label">Last 4 weeks, all sites</span>
+        </div>
+        <div class="chart" id="trendChart" role="img" aria-label="Bar chart of synthetic submissions by week"></div>
+      </article>
+
+      <article class="panel quality-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Review queue</p>
+            <h2>Data quality checks</h2>
+          </div>
+          <span class="quality-count" id="qualityCount">0</span>
+        </div>
+        <p class="quality-copy">Example checks flag missing reporting fields and values for follow-up.</p>
+        <div class="quality-list" id="qualityList"></div>
+      </article>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="panel-heading table-heading">
+        <div>
+          <p class="eyebrow">Disaggregated summary</p>
+          <h2>Indicator progress by site</h2>
+        </div>
+        <span class="small-label" id="rowCount">0 rows</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Site</th>
+              <th scope="col">Service area</th>
+              <th scope="col">Example measure</th>
+              <th scope="col">This week</th>
+              <th scope="col">Target progress</th>
+              <th scope="col">Review status</th>
+            </tr>
+          </thead>
+          <tbody id="indicatorRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <p>Every site, label, measure, and value in this demo is fictional. Do not use this package to connect to production systems or make operational decisions.</p>
+      <p>Prepared by Stephen Charles Olet · Demonstration edition 0.1.0</p>
+    </footer>
+  </main>
+  <script src="demo-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

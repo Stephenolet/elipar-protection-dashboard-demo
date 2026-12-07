@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this demonstration, cite it as a software portfolio artifact. Replace the repository URL and add a DOI after publication."
+title: "ELIPAR Protection Monitoring Dashboard, Synthetic Demo"
+type: software
+version: 0.1.0
+date-released: 2026-12-07
+license: MIT
+authors:
+  - family-names: Olet
+    given-names: Stephen Charles
+    affiliation: International Rescue Committee, Uganda
