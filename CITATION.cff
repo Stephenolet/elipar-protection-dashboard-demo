@@ -3,7 +3,9 @@ message: "If you use this work, please cite it using the metadata below."
 title: "ELIPAR Protection Monitoring Dashboard, Synthetic Demo"
 type: software
 version: 0.1.0
-date-released: 2026-12-07
+doi: 10.5281/zenodo.25623555
+repository-code: "https://github.com/Stephenolet/elipar-protection-dashboard-demo"
+date-released: 2026-12-25
 license: MIT
 authors:
   - family-names: Olet
